@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif"><title id="t">Diagram wiring Physical Distance Car</title><desc id="d">Koneksi pin Arduino ke sensor, servo, driver, dan motor</desc><rect x="0" y="0" width="1200" height="640" rx="20" fill="#0d2329" />
+<rect x="430" y="60" width="190" height="520" rx="16" fill="#0b5f73" stroke="#1fb5bd" stroke-width="2.5"/>
+<text x="525" y="312" font-size="26" fill="#eef6f5" text-anchor="middle" font-weight="700">Arduino</text>
+<text x="525" y="340" font-size="20" fill="#9dbabd" text-anchor="middle" font-weight="400">Uno</text>
+<rect x="50" y="70" width="210" height="90" rx="12" fill="#16343c" stroke="#f2b84b" stroke-width="2.5"/><text x="155.0" y="111.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Ultrasonik</text><text x="155.0" y="135.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">TRIG, ECHO</text>
+<path d="M260 97H430" stroke="#f2b84b" stroke-width="3"/><text x="345.0" y="89" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">A0 TRIG</text>
+<path d="M260 137H430" stroke="#f2b84b" stroke-width="3"/><text x="345.0" y="129" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">A1 ECHO</text>
+<rect x="50" y="210" width="210" height="90" rx="12" fill="#16343c" stroke="#f2b84b" stroke-width="2.5"/><text x="155.0" y="251.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">IR kanan</text><text x="155.0" y="275.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">output digital</text>
+<path d="M260 255H430" stroke="#f2b84b" stroke-width="3"/><text x="345.0" y="247" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">A2</text>
+<rect x="50" y="350" width="210" height="90" rx="12" fill="#16343c" stroke="#f2b84b" stroke-width="2.5"/><text x="155.0" y="391.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">IR kiri</text><text x="155.0" y="415.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">output digital</text>
+<path d="M260 395H430" stroke="#f2b84b" stroke-width="3"/><text x="345.0" y="387" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">A3</text>
+<rect x="50" y="490" width="210" height="90" rx="12" fill="#16343c" stroke="#f2b84b" stroke-width="2.5"/><text x="155.0" y="531.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Servo</text><text x="155.0" y="555.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">sinyal</text>
+<path d="M260 535H430" stroke="#f2b84b" stroke-width="3"/><text x="345.0" y="527" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D12</text>
+<rect x="790" y="60" width="170" height="240" rx="12" fill="#16343c" stroke="#6fd08c" stroke-width="2.5"/><text x="875.0" y="176.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Driver</text><text x="875.0" y="200.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kanan</text>
+<path d="M620 110H790" stroke="#6fd08c" stroke-width="3"/><text x="705.0" y="102" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D9, D8</text>
+<path d="M960 110H1020" stroke="#6fd08c" stroke-width="3"/>
+<rect x="1020" y="70" width="140" height="80" rx="12" fill="#16343c" stroke="#6fd08c" stroke-width="2.5"/><text x="1090.0" y="106.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Depan</text><text x="1090.0" y="130.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kanan</text>
+<path d="M620 250H790" stroke="#6fd08c" stroke-width="3"/><text x="705.0" y="242" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D5, D4</text>
+<path d="M960 250H1020" stroke="#6fd08c" stroke-width="3"/>
+<rect x="1020" y="210" width="140" height="80" rx="12" fill="#16343c" stroke="#6fd08c" stroke-width="2.5"/><text x="1090.0" y="246.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Belakang</text><text x="1090.0" y="270.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kanan</text>
+<path d="M620 180H790" stroke="#6fd08c" stroke-width="3"/><text x="705.0" y="172" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D10 enable</text>
+<rect x="790" y="340" width="170" height="240" rx="12" fill="#16343c" stroke="#f0745c" stroke-width="2.5"/><text x="875.0" y="456.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Driver</text><text x="875.0" y="480.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kiri</text>
+<path d="M620 390H790" stroke="#f0745c" stroke-width="3"/><text x="705.0" y="382" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D7, D6</text>
+<path d="M960 390H1020" stroke="#f0745c" stroke-width="3"/>
+<rect x="1020" y="350" width="140" height="80" rx="12" fill="#16343c" stroke="#f0745c" stroke-width="2.5"/><text x="1090.0" y="386.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Depan</text><text x="1090.0" y="410.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kiri</text>
+<path d="M620 530H790" stroke="#f0745c" stroke-width="3"/><text x="705.0" y="522" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D3, D2</text>
+<path d="M960 530H1020" stroke="#f0745c" stroke-width="3"/>
+<rect x="1020" y="490" width="140" height="80" rx="12" fill="#16343c" stroke="#f0745c" stroke-width="2.5"/><text x="1090.0" y="526.0" font-size="19" fill="#eef6f5" text-anchor="middle" font-weight="700">Belakang</text><text x="1090.0" y="550.0" font-size="15" fill="#9dbabd" text-anchor="middle" font-weight="400">kiri</text>
+<path d="M620 460H790" stroke="#f0745c" stroke-width="3"/><text x="705.0" y="452" font-size="16" fill="#eef6f5" text-anchor="middle" font-weight="400">D11 enable</text>
+<text x="600" y="618" font-size="16" fill="#9dbabd" text-anchor="middle" font-weight="400">Pasangan pin motor: maju, mundur. GND Arduino, driver, dan baterai disatukan.</text>
+</svg>
